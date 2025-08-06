@@ -34,3 +34,31 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8e1e9c1a-4a0d-4a0d-9924-c8e98ef6fe6c" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/5e19b9d6-4987-41ab-af66-8c47b2e0d184" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/80bd9384-fe93-4003-8871-91ca42046112" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/f2c679c6-5e23-42c2-9ee7-2005fef16e55" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4d6a4d42-655f-45a1-9f3c-a6ffa8fe8984" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8a3ac06c-41b5-4a1d-863a-59598ca0f3d6" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
